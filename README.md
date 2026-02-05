@@ -110,8 +110,8 @@ La interfaz está optimizada para pantallas **HiDPI**, con renderizado mejorado 
 
 Requiere:
 
-* 🐍 Python **3.11**
-* Entorno virtual activo
+    * 🐍 Python **3.11**
+    * Entorno virtual activo
 
 ```bash
   py -3.11 -m venv venv
@@ -120,7 +120,7 @@ Requiere:
   python .\main.py
 ```
 
-* Dependencias instaladas
+    * Dependencias instaladas
 
 * **Opción 2:** **Ejecutable (.exe)** – recomendado
 
