@@ -23,56 +23,42 @@ Aplicación de escritorio profesional para **convertir imágenes a iconos `.ico`
 ## ✨ Características principales
 
 * 🎯 **Conversión precisa y rápida a `.ico`**
-
   * Genera iconos multiresolución listos para Windows.
 
 * 🖱️ **Drag & Drop intuitivo**
-
   * Arrastra una imagen directamente a la aplicación.
   * Soporte visual claro y estados bien definidos.
-  * Nativo de archivos de imagen.
 
 * 🧠 **Validación inteligente de imágenes**
-
   * Rechazo automático de formatos incompatibles (por ejemplo `.ico`).
   * Solo se aceptan imágenes válidas: **PNG, JPG, JPEG**.
 
 * 🚫 **Protección contra errores comunes**
-
   * Evita convertir archivos inválidos.
   * Mensajes claros y traducidos para el usuario.
 
 * 🌍 **Internacionalización (i18n)**
-
   * Sistema de traducciones basado en JSON.
   * Idioma por defecto: Español (listo para ampliar).
 
 * 🖼️ **UI optimizada para HiDPI**
-
   * Conciencia de DPI en Windows.
   * Assets preparados para pantallas de alta resolución.
 
 * 🧩 **Arquitectura modular y profesional**
-
   * Separación clara entre UI, lógica, validación y procesamiento.
   * Código mantenible y escalable.
 
 * 📂 **Acceso rápido a resultados**
-
   * Botón para abrir directamente la carpeta del icono generado.
 
-* 📝 **Logging interno**
-
+* 📝 **Logging interno** 
   * Registro de eventos y errores para depuración profesional.
 
 * 📦 Ejecutable `.exe` **portable** (no requiere instalación)
-
 * 🧩 Todo el runtime embebido (PyInstaller one-file)
-
 * 🖼️ Interfaz gráfica con Tkinter
-
 * 🔐 Ejecutable **firmado digitalmente** (Code Signing)
-
 * 🪟 Compatible con Windows 10 / 11
 
 ---
@@ -143,15 +129,10 @@ El proyecto está preparado para distribuirse como archivo ejecutable (.exe) par
 Ventajas:
 
 * ✅ No requiere Python instalado
-
 * ✅ Mantiene Drag & Drop
-
 * ✅ Incluye assets, fuentes e idiomas
-
 * ✅ Ideal para usuarios finales
-
 * ✅ Ejecutable totalmente portable
-
 * ✅ Listo para usar al descargar
 
 ⬇️ Descarga
@@ -170,13 +151,9 @@ Puede incluirse un archivo .vbs que lance la aplicación Python de forma transpa
 El ejecutable fue construido utilizando:
 
   * 🐍 Python 3.11
-
   * 📄 PyInstaller (modo one-file)
-
   * Windows SDK (signtool) para firma digital
-
   * Entorno Windows 10 / 11
-
 ---
 ---
 
@@ -230,9 +207,7 @@ Ico_Converter/
 ## 🛠️ Requisitos Técnicos 
 
 * 🐍 Python: **3.11** (recomendado, probado)
-
 * 🪟 Sistema operativo: Windows 10 / 11
-
 * 🖥️ Arquitectura: x64
 ---
 ---
@@ -260,13 +235,9 @@ pip install -r requirements.txt
 Este proyecto distribuye un ejecutable firmado digitalmente para garantizar:
 
 * ✔ Integridad del archivo (no ha sido modificado)
-
 * ✔ Autenticidad del origen
-
 * ✔ Reducción de advertencias de Windows SmartScreen
-
 * ✔ Mayor confianza al ejecutar el programa
-
 ---
 
 ---
@@ -280,7 +251,6 @@ Este proyecto distribuye un ejecutable firmado digitalmente para garantizar:
 * Puede ejecutarse desde USB o cualquier carpeta
 
 ---
-
 ---
 ## 👨‍💻 Autor
 
@@ -298,13 +268,10 @@ Este proyecto distribuye un ejecutable firmado digitalmente para garantizar:
 ✔ Orientado a uso profesional
 
 ---
-
 ⭐ Si este proyecto te resulta útil, considera dejar una estrella en el repositorio.
-
 ---
 
 ## 📄 Licencia
-
 Este proyecto se distribuye bajo la licencia **MIT**.
 
 ---
